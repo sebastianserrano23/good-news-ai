@@ -14,4 +14,4 @@ class Settings(BaseSettings):
     fetch_interval_minutes: int = 15
 
 
-settings = Settings()
+settings = Settings()  # type: ignore
